@@ -1,0 +1,148 @@
+body {
+  margin: 0;
+  padding: 20px;
+  background-color: #05050f;
+  font-family: Georgia, serif;
+  color: #d0d8f0;
+}
+
+h1 {
+  font-size: 36px;
+  color: #ffffff;
+  text-align: center;
+  margin: 0 0 6px 0;
+}
+
+h2 {
+  font-size: 18px;
+  color: #7ec8e3;
+  margin: 0 0 14px 0;
+}
+
+p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #b0c0de;
+}
+
+
+ul, ol {
+  padding-left: 20px;
+  line-height: 2;
+  color: #b0c0de;
+}
+
+#page-wrapper {
+  max-width: 750px;
+  margin: 0 auto;
+  background-color: #0a0a2e;
+  border: 1px solid #1e2a50;
+  border-radius: 12px;
+  padding: 10px;
+}
+
+#header {
+  text-align: center;
+  padding: 30px 20px 20px;
+  border-bottom: 1px solid #1e2a50;
+  margin-bottom: 6px;
+}
+
+#about {
+  background-color: #0d1030;
+}
+
+#facts {
+  padding: 20px 25px;
+  border: 2px solid #7ec8e3;
+  width: 80%;
+  margin: 0 auto 6px auto;
+  border-radius: 8px;
+  
+}
+
+#footer {
+  text-align: center;
+  font-size: 12px;
+  color: #4a5a80;
+  padding: 16px;
+  border-top: 1px solid #1e2a50;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #7ec8e3;
+  text-align: center;
+  font-style: italic;
+  margin: 0;
+}
+
+.section {
+  padding: 24px 28px;
+  margin-bottom: 6px;
+  border-bottom: 1px solid #1e2a50;
+}
+
+.photo-row {
+  text-align: center; 
+}
+
+.photo {
+  width: 100%;     
+  height: auto;    
+  display: block;    
+  background-color: #040415;
+}
+
+.photo-card {
+  display: inline-block;
+  vertical-align: top;
+  width: 320px;      
+  margin: 10px;
+  background-color: #060616;
+  border: 1px solid #1e2a50; 
+  
+  border-radius: 12px; 
+  box-shadow: 0 4px 8px rgba(0,0,0,0.5); 
+}
+
+.caption {
+  font-size: 12px;
+  color: #7ec8e3;
+  font-style: italic;
+  padding: 8px;
+  margin: 0;
+}
+
+.planet-list {
+  list-style-type: disc;
+}
+
+.facts-list {
+  margin: 0;
+}
+
+.link-btn {
+  display: inline-block;
+  color: #05050f;
+  background-color: #7ec8e3;
+  text-decoration: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Pseudo-class:hover */
+.link-btn:hover {
+  background-color: #0e77e6;
+}
+
+.photo-card:hover {
+  border-color: #7ec8e3;
+}
+
+#about p {
+  font-size: 15px;
+  color: #c0cce8;
+}
